@@ -1,0 +1,69 @@
+curso,nombre,ciclo,prerrequisitos
+IS141,Algoritmos,1,
+MA141,Matemática Básica,1,
+MA143,Cálculo I,1,
+LE141,Comunicación Oral y Escrita,1,
+EC141,Economía,1,
+MD141,Método del Estudio Universitario,1,
+IS142,Programación Orientada a Objetos,2,IS141
+MA142,Matemática Discreta,2,MA141
+MA144,Cálculo II,2,MA143
+FS142,Física I,2,MA143
+EC142,Microeconomía,2,EC141
+AD142,Administración General,2,
+IS241,Estructuras de Datos,3,IS142
+MA241,Álgebra Lineal,3,MA141
+MA243,Cálculo III,3,MA144
+ES241,Estadística I,3,MA144
+FS241,Física II,3,FS142
+EC241,Macroeconomía,3,EC142
+IS262,Investigación de Operaciones I,4,MA241
+IS242,Métodos Numéricos,4,MA243
+ES244,Estadística II,4,ES241
+IS244,Sistemas Eléctricos y Electrónicos,4,FS241
+IS246,Teoría General de Sistemas,4,
+IS248,Organización y Métodos,4,AD142
+CO341,Contabilidad General,5,
+IS347,Investigación de Operaciones II,5,IS262
+CS341,Liderazgo,5,
+IS341,Sistemas Digitales y Arquitectura de Computadoras,5,IS244
+IS343,Metodología de Sistemas Blandos,5,IS246
+IS345,Planeamiento de Sistemas de Información,5,IS246;IS248
+CO342,Sistema de Costos,6,CO341
+IS342,Teoría de Decisiones,6,IS347
+IS344,Sistemas Operativos,6,IS341
+IS346,Sistemas Dinámicos,6,IS343
+IS348,Modelamiento de Datos,6,IS345
+IS362,Sistemas de Información I,6,IS345
+EC441,Ingeniería Económica,7,CO342
+AD441,Logística,7,IS347
+IS441,Redes de Computadoras,7,IS344
+IS443,Administración de Bases de Datos,7,IS348
+IS445,Sistemas de Información II,7,IS362;IS348
+IS451,Ingeniería de la Información (electivo),7,IS362
+IS453,Ingeniería de Software (electivo),7,
+AD451,Creatividad Empresarial (electivo),7,
+IS442,Sistemas Expertos,8,MA142
+AD442,Gestión Financiera,8,EC441
+IS444,Seguridad Informática,8,IS441
+IS446,Sistemas de Información Gerencial,8,IS445;IS443
+AD444,Gestión de Recursos Humanos,8,IS248
+IS452,Calidad Total (electivo),8,
+IS454,Desarrollo Web (electivo),8,
+AD452,Seminario de Empresas (electivo),8,
+IS541,Control y Automatización de Procesos,9,IS442
+AD541,Proyectos de Inversión,9,AD442
+IS543,Seminario de Tesis I,9,
+IS545,Comercio Electrónico,9,IS444
+IS547,Auditoría de Sistemas,9,IS444
+IS551,Reingeniería de Procesos (electivo),9,
+IS553,Sistemas Distribuidos (electivo),9,
+AD551,Mercadotecnia (electivo),9,
+IS548,Planeamiento Estratégico de Negocios,10,AD541
+IS542,Seminario de Tesis II,10,IS543
+DE542,Legislación,10,
+IS544,Taller de Ingeniería de Sistemas,10,IS446
+IS546,Prácticas Pre-Profesionales,10,
+IS552,Soporte para la Toma de Decisiones (electivo),10,
+IS554,Gestión de Centros de Información (electivo),10,
+AD552,Gestión de Empresas (electivo),10,

@@ -1,0 +1,75 @@
+curso,nombre,ciclo,prerrequisitos
+070211,Cálculo Diferencial,1,
+070212,Taller de Comprensión y Redacción,1,
+070213,Métodos de Estudio Universitario,1,
+070214,Tecnologías de Información y Comunicación,1,
+070215,Matemática Básica,1,
+070216,Introducción a la Ingeniería de Software y Sistemas,1,
+070221,Cálculo Integral,2,070215;070211
+070222,Desarrollo Personal y Comportamiento Organizacional,2,
+070223,Epistemología,2,
+070224,Ecología y Medio Ambiente Sostenible,2,
+070225,Realidad Regional Nacional y Mundial,2,
+070226,Física I,2,
+070227,Fundamentos y Metodología de la Programación,2,070216
+070231,Cálculo Vectorial,3,070211
+070232,Física II,3,070226
+070233,Álgebra Lineal,3,070215
+070234,Estructuras Discretas I,3,070215
+070235,Inglés Técnico,3,
+070236,Algoritmos y Estructuras de Datos I,3,070227
+070237,Programación Orientada a Objetos,3,070227
+070241,Estructuras Discretas II,4,070234
+070242,Estadística Descriptiva y Probabilidades,4,
+070243,Circuitos Eléctricos Electrónicos y Digitales,4,070232
+070244,Métodos Numéricos Computacionales,4,070227
+070245,Interfaz Humano Computador,4,070227
+070246,Algoritmos y Estructuras de Datos II,4,070236
+070247,Entornos para Desarrollo de Aplicaciones,4,070236
+070251,Investigación de Operaciones,5,070233
+070252,Estadística Inferencial,5,070242
+070253,Arquitectura de Computadoras,5,070243
+070254,Teoría de Lenguajes y Compiladores,5,070241;070246
+070255,Análisis y Diseño de Algoritmos,5,070246
+070256,Base de Datos I,5,070246
+070257,Métodos de Investigación en Ingeniería de Software y Sistemas,5,
+070261,Automatización y Control,6,070253
+070262,Computación Paralela y Distribuida,6,
+070263,Tecnología y Arte Digital,6,070247
+070264,Computación en la Nube,6,070256
+070265,Sistemas Operativos,6,070253
+070266,Base de Datos II,6,070256
+070267,Metodologías Ágiles,6,070256
+070271,Ingeniería de Software,7,070267
+070273,Simulación de Sistemas Computacionales,7,070255
+070274,Técnicas Avanzadas de Programación,7,070246
+070275,Redes y Comunicaciones,7,070253
+070276,Inteligencia Artificial I,7,070262
+070277,Computación Gráfica,7,070263
+0702E1,Sistemas de Información Gerencial (electivo),7,
+0702E2,Análisis y Diseño de Sistemas (electivo),7,
+070281,Desarrollo de Software I,8,070271
+070283,Robótica,8,070261
+070284,Proyecto de Investigación e Innovación I,8,070257
+070285,Ciencia de Datos I,8,070266;070264
+070286,Inteligencia Artificial II,8,070276
+070287,Visión Computacional,8,070277
+0702E3,Emprendimiento Informático (electivo),8,
+0702E4,Inteligencia de Negocios (electivo),8,
+0702E5,Programación Concurrente (electivo),8,
+070291,Desarrollo de Software II,9,070281
+070293,Calidad de Software,9,070281
+070294,Proyecto de Investigación e Innovación II,9,070284
+070295,Ciencia de Datos II,9,070285
+070296,Inteligencia Artificial III,9,070286
+070297,Criptografía y Ciberseguridad,9,070274;070275
+0702E6,Gobierno Electrónico (electivo),9,
+0702E7,Gestión de Proyectos de TI (electivo),9,
+0702A1,Desarrollo de Software III,10,070291
+0702A3,Desarrollo de Aplicaciones Interactivas e Inmersivas,10,070291
+0702A4,Trabajo de Investigación,10,070294
+0702A5,Desarrollo Basado en Plataformas,10,070291
+0702A6,Prácticas Preprofesionales,10,
+0702E8,Hacking Ético (electivo),10,
+0702E9,Desarrollo de Aplicaciones Móviles (electivo),10,
+0702EA,Desarrollo de Videojuegos (electivo),10,

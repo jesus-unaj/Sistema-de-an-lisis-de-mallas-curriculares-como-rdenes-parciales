@@ -1,0 +1,7 @@
+malla,n,R,R_cierre,R_red,redundantes,cadena,ancho,ciclos_nominales,grado_salida_medio,valida,datos_reales
+UNAC_Callao_Ing_Sistemas_2023,66,59,221,59,0,8,23,10,0.8939393939393939,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas,74,52,195,52,0,10,41,10,0.7027027027027027,True,True
+UNAP_Puno_Ing_Sistemas_2023,74,49,155,49,0,10,45,10,0.6621621621621622,True,True
+UNI_Lima_Ing_Sistemas_2018,64,63,356,63,0,10,17,10,0.984375,True,True
+UNSCH_Huamanga_Ing_Sistemas,68,47,147,47,0,9,32,10,0.6911764705882353,True,True
+UNSLG_Ica_Ing_Sistemas_2021,60,23,32,23,0,4,40,10,0.38333333333333336,True,True

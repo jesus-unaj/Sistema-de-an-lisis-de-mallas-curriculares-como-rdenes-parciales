@@ -1,0 +1,65 @@
+curso,nombre,ciclo,prerrequisitos
+FB101,Geometría Analítica,1,
+BMA01,Cálculo Diferencial,1,
+BQU01,Química I,1,
+BIC01,Introducción a la Computación,1,
+BRC01,Redacción y Comunicación,1,
+SI101,Introducción al Pensamiento y a la Ingeniería de Sistemas,1,
+BMA03,Álgebra Lineal,2,FB101
+BMA02,Cálculo Integral,2,BMA01
+BEF01,Ética y Filosofía Política,2,
+SI201,Psicología Sistémica,2,SI101
+SI203,Teoría y Ciencia de Sistemas,2,SI101
+SI207,Sistemas Biológicos y Ecológicos,2,BMA01
+SI205,Algoritmia y Estructura de Datos,2,BIC01
+FB301,Matemática Discreta,3,BMA03
+FB303,Cálculo Multivariable,3,BMA02
+BFI01,Física I,3,
+HU301,Metodología de la Investigación,3,BRC01;SI203
+FB305,Estadística y Probabilidades,3,BMA02
+SI301,Teoría y Ciencia de Sistemas Aplicados,3,SI201
+SI302,Programación Orientada a Objetos,3,SI205
+FB402,Cálculo Numérico,4,FB301
+FB403,Ecuaciones Diferenciales,4,FB303
+FB401,Física II,4,BFI01
+FB405,Estadística Aplicada,4,FB305
+HU102,Desarrollo Personal,4,BEF01
+SI403,Metodología de los Sistemas Blandos,4,SI301;HU301
+SI405,Modelado Conceptual de Datos,4,SI302
+FB501,Matemática Aplicada,5,FB402
+SI505,Diseño de Base de Datos,5,SI405
+BRN01,Realidad Nacional. Constitución y Derechos Humanos,5,
+SI501,Investigación de Operaciones I,5,FB405
+BEG01,Economía General,5,
+GE501,Teoría Organizacional,5,FB405
+SI503,Ingeniería de Procesos,5,SI301
+GE605,Sistema y Gestión Financiera,6,BEG01
+SI603,Modelado de Procesos de Ciclo de Vida de Sistemas,6,SI503
+SI601,Investigación de Operaciones II,6,SI501
+SI602,Dinámica de Sistemas,6,FB403
+SI604,Análisis y Diseño de Sistemas,6,SI403;FB501
+SI605,Arquitectura Empresarial,6,SI503;GE501
+SI607,Arquitectura Computacional y Redes,6,SI505
+GE709,Sistemas de Calidad,7,SI603
+GE703,Sistemas Integrados Empresariales,7,GE605
+SI701,Modelado Sistémico y Simulación,7,SI601
+SI702,Taller de Dinámica de Sistemas,7,SI602
+SI704,Gestión de la Ingeniería de Sistemas,7,GE501;SI503
+SI705,Estándares de la Ingeniería de Sistemas,7,SI604
+SI707,Ingeniería de Software,7,SI607
+SI801,Modelo del Sistema Viable,8,GE709;GE501
+GE801,Planeamiento y Gestión Estratégica,8,GE709
+GE803,Sistemas Analíticos,8,GE703
+SI805,Integración de Sistemas,8,SI705;SI704
+SI807,Sistemas de Inteligencia de Negocio,8,SI702;SI701
+SI806,Desarrollo Adaptativo e Integrado del Software,8,SI707
+SI901,Proyecto de Tesis en Ingeniería de Sistemas I,9,SI807
+SI902,Ingeniería de Sistemas de Servicio,9,GE801
+SI903,Implementación de Sistemas,9,GE803;SI805
+SI904,Seguridad de Sistemas,9,SI805
+GE902,Diseño y Evaluación de Proyectos,9,GE801
+SI035,Proyecto de Tesis en Ingeniería de Sistemas II,10,SI901
+SI055,Gestión de Proyectos,10,GE902
+SI075,Auditoría de Sistemas,10,SI904
+SI085,Aplicación de Negocios Electrónicos,10,SI903
+SI095,Ingeniería Empresarial,10,SI902

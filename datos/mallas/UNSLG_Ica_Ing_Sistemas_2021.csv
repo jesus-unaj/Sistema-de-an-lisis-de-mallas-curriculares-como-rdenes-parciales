@@ -1,0 +1,61 @@
+curso,nombre,ciclo,prerrequisitos
+1P35011,Introducción a la Ingeniería de Sistemas,1,
+1P35012,Introducción a la Formación Profesional,1,
+1P35013,Investigación Formativa,1,
+1P35014,Liderazgo,1,
+1P35015,Lenguaje y Comunicación,1,
+1P35016,Matemática Superior,1,
+1P35021,Cálculo Diferencial aplicado a la Ingeniería de Sistemas,2,
+1P35022,Ética y Sociedad,2,
+1P35023,Introducción a la Informática,2,
+1P35024,Sociología Ambiental,2,
+1P35025,Defensa Nacional y Desastres Naturales,2,
+1P35026,Redacción y Técnicas de la Comunicación,2,
+1P35031,Algoritmos y Estructura de Datos,3,
+1P35032,Física Aplicada a la Ingeniería de Sistemas,3,
+1P35033,Cálculo Integral aplicado a la Ingeniería de Sistemas,3,1P35021
+1P35034,Fundamentos de Lenguaje de Programación,3,
+1P35035,Estadística Aplicada,3,
+1P35036,Fundamentos de Microeconomía,3,
+1P35041,Teoría y Diseño de Base de Datos,4,
+1P35042,Lenguaje de Programación Avanzada,4,1P35034
+1P35043,Matemática Discreta,4,1P35033
+1P35044,Ecuaciones Diferenciales,4,1P35033
+1P35045,Algoritmos y Estructuras de Datos Avanzadas,4,1P35031
+1P35046,Simulación de Sistemas Discretos,4,
+1P35051,Organización y Administración de Empresas,5,
+1P35052,Fundamentos de Arquitectura Empresarial,5,
+1P35053,Finanzas y Contabilidad,5,1P35036
+1P35054,Sistemas de Información,5,
+1P35055,Interfaz Hombre Máquina (IHM),5,
+1P35056,Administración de Base de Datos,5,1P35041
+1P35061,Lenguaje de Programación Analítico,6,1P35042
+1P35062,Análisis y Diseño de Sistemas,6,1P35054
+1P35063,Data Science,6,1P35054
+1P35064,Desarrollo de Aplicaciones Móviles,6,
+1P35065,Tecnología Cloud Computing,6,
+1P35066,Metodología de la Investigación,6,
+1P35071,Fundamentos de Electrónica Digital,7,1P35032
+1P35072,Arquitectura de Computadoras,7,1P35055
+1P35073,Redes y Comunicación de Datos,7,
+1P35074,Sistemas Operativos,7,
+1P35075,Compiladores,7,
+1P35076,Arquitectura de Redes,7,
+1P35081,Arquitectura de Data Center,8,1P35076
+1P35082,Electrónica Digital Avanzada,8,1P35071
+1P35083,Ciberseguridad,8,
+1P35084,Ethical Hacking,8,
+1P35085,Inteligencia Artificial,8,1P35075
+1P35086,Seguridad y Auditoría de Sistemas,8,
+1P35091,Gerencia de Proyectos de TI,9,
+1P35092,Innovación Tecnológica,9,1P35055
+1P35093,Marketing Digital,9,1P35063
+1P35094,Proyecto de Tesis,9,1P35066
+1P35095,Análisis y Diseño de Arquitectura Empresarial,9,1P35052
+1P35096,Ingeniería de Software,9,
+1P35101,Informe Final de Tesis,10,1P35094
+1P35102,Control de Calidad y Pruebas de Software,10,1P35086
+1P35103,Sistemas de Información Empresarial,10,1P35093
+1P35104,Inteligencia de Negocios,10,1P35056
+1P35105,Prácticas Preprofesionales,10,
+1P35106,Diseño e Implementación de Sistemas,10,

@@ -1,0 +1,49 @@
+curso,nombre,ciclo,prerrequisitos
+MA101,Matemática Básica,1,
+CO101,Comunicación y Lenguaje,1,
+IN101,Introducción a la Ingeniería de Software,1,
+LG101,Lógica y Pensamiento Crítico,1,
+FI101,Metodología del Estudio,1,
+MA102,Cálculo I,2,MA101
+PR102,Fundamentos de Programación,2,IN101
+ES102,Estructuras Discretas I,2,MA101;LG101
+FS102,Física General,2,MA101
+CO102,Redacción Académica,2,CO101
+MA103,Cálculo II,3,MA102
+PR103,Programación Orientada a Objetos,3,PR102
+ES103,Estructuras Discretas II,3,ES102
+EC103,Estadística,3,MA102
+AR103,Arquitectura de Computadoras,3,FS102;PR102
+ED104,Estructuras de Datos,4,PR103;ES102
+BD104,Bases de Datos I,4,PR103
+AN104,Análisis y Diseño de Sistemas,4,PR103
+AL104,Álgebra Lineal,4,MA102
+SO104,Sistemas Operativos,4,AR103
+AA105,Análisis de Algoritmos,5,ED104;ES103
+BD105,Bases de Datos II,5,BD104
+IS105,Ingeniería de Software I,5,AN104
+RE105,Redes de Computadoras,5,SO104
+PE105,Probabilidades,5,EC103;MA103
+IS106,Ingeniería de Software II,6,IS105;BD104
+WE106,Desarrollo Web,6,BD105;PR103
+IA106,Inteligencia Artificial,6,AA105;PE105;AL104
+SE106,Seguridad Informática,6,RE105
+IH106,Interacción Humano-Computador,6,AN104
+IS107,Ingeniería de Requisitos,7,IS106
+AP107,Aplicaciones Móviles,7,WE106
+SD107,Sistemas Distribuidos,7,RE105;SO104;ED104
+GP107,Gestión de Proyectos de Software,7,IS106
+IO107,Investigación Operativa,7,AL104;PE105
+AS108,Arquitectura de Software,8,IS107;SD107
+CL108,Computación en la Nube,8,SD107
+CA108,Calidad y Pruebas de Software,8,IS106
+TI108,Taller de Investigación I,8,CO102;EC103
+EM108,Emprendimiento,8,GP107
+DS109,DevOps y Despliegue,9,CL108;CA108
+TI109,Taller de Investigación II,9,TI108
+PS109,Proyecto de Software I,9,AS108;GP107
+GN108,Gerencia para Ingeniería,8,GP107
+FN109,Finanzas para Ingeniería,9,GN108
+PS110,Proyecto de Software II,10,PS109;DS109
+TT110,Tesis,10,TI109
+DE110,Diseño y Evaluación de Proyectos,10,GN108;FN109

@@ -1,0 +1,67 @@
+curso,nombre,ciclo,prerrequisitos
+ISEG101,Cálculo I,1,
+ISEG102,Matemática Básica,1,
+ISEE101,Teoría de la Información y Codificación,1,
+ISEG103,Economía de la Empresa,1,
+ISEG104,Idioma I,1,
+ISEG105,Actividades Culturales,1,
+ISEG201,Física I,2,ISEG102
+ISEE201,Programación Estructurada,2,ISEE101
+ISEG202,Contabilidad Empresarial,2,
+ISEG203,Cálculo II,2,ISEG101
+ISEE202,Introducción a la Ingeniería de Sistemas,2,ISEE101
+ISEG204,Idioma II,2,ISEG104
+ISEG301,Física II,3,ISEG201
+ISEG302,Cálculo III,3,ISEG203
+ISEE301,Programación Orientada a Objetos I,3,ISEE201
+ISEE302,Base de Datos I,3,ISEE202
+ISEG303,Metodología de la Investigación y Redacción,3,ISEE202
+ISEG304,Idioma III,3,ISEG204
+ISEE401,Programación Orientada a Objetos II,4,ISEE301
+ISEE402,Base de Datos II,4,ISEE302
+ISEE403,Circuitos Eléctricos y Electrónicos,4,ISEG301
+ISEE404,Teoría de Sistemas,4,ISEE202
+ISEE405,Programación Web I,4,ISEE301
+ISEE501,Costos y Presupuesto,5,ISEG202
+ISEE502,Investigación de Operaciones,5,ISEG203
+ISEE503,Programación Web II,5,ISEE405
+ISEE504,Sistemas Digitales,5,ISEE403
+ISEE505,Base de Datos III,5,ISEE402
+ISEE601,Robótica y Automatización de Procesos,6,ISEE504
+ISEE602,Análisis de Sistemas de Información,6,ISEE402
+ISEE603,Arquitectura y Organización de la Computadora,6,ISEE404
+ISEE604,Simulación de Sistemas,6,ISEE505
+ISEE605,Estadística para la Investigación Científica,6,ISEG302
+ISEE606,Métodos Numéricos,6,ISEG302
+ISEE701,Dinámica de Sistemas,7,ISEE604
+ISEE702,Sistemas Operativos,7,ISEE603
+ISEE703,Ingeniería Económica y Financiera,7,ISEE501
+ISEE704,Diseño de Sistemas de Información,7,ISEE602
+ISEE705,Diseño y Gestión de Procesos Organizacionales,7,ISEG103
+ISEE791,Modelo de Procesos Organizacionales (E1),7,ISEE602
+ISEE792,Telecomunicaciones y Redes (E1),7,ISEE601
+ISEE793,Seguridad Informática (E1),7,ISEE603
+ISEE801,Gestión del Conocimiento,8,ISEE704
+ISEE802,Tesis I,8,ISEG303
+ISEE803,Seguridad de Redes I,8,ISEE403
+ISEE804,Formulación y Evaluación de Proyectos de Inversión,8,ISEE703
+ISEE805,Sistema de Gestión de Calidad,8,ISEE602
+ISEE891,Teoría de Lenguajes y Compiladores (E2),8,ISEE793
+ISEE892,Sistemas Distribuidos (E2),8,ISEE792
+ISEE893,Taller de Procesos Organizacionales (E2),8,ISEE791
+ISEE901,Ingeniería de Software,9,ISEE503
+ISEE902,Tesis II,9,ISEE802
+ISEE903,Gestión de Procesos Tecnológicos,9,ISEE805
+ISEE904,Seguridad de Redes II,9,ISEE803
+ISEE905,Proyecto de Sistemas,9,ISEE804
+ISEE991,Aplicaciones de Negocios Electrónicos (E3),9,ISEE705
+ISEE992,Sistemas Complejos (E3),9,ISEE404
+ISEE993,Seguridad de Redes de Datos (E3),9,ISEE803
+ISEE1001,Sistemas Basados en Conocimiento,10,ISEE801
+ISEE1002,Tesis III,10,ISEE902
+ISEE1003,Auditoría de Sistemas,10,ISEE904
+ISEE1004,Seguridad de la Información,10,ISEE904
+ISEE1005,Inteligencia de Negocios,10,ISEE805
+ISEE1091,Artículo Científico (E4),10,ISEE902
+ISEE1092,Realidad Virtual (E4),10,ISEE993
+ISEE1093,Planeamiento Estratégico de Sistemas (E4),10,ISEE905

@@ -1,0 +1,47 @@
+caso,valor_teorico_o_referencia,valor_software,coincide
+UNAC_Callao_Ing_Sistemas_2023: cierre = networkx.transitive_closure_dag,221,221,True
+UNAC_Callao_Ing_Sistemas_2023: cierre idéntico (conjunto de pares),True,True,True
+UNAC_Callao_Ing_Sistemas_2023: reducción = networkx.transitive_reduction,True,True,True
+UNAC_Callao_Ing_Sistemas_2023: Warshall triple = Warshall bits = BFS,True,True,True
+UNAC_Callao_Ing_Sistemas_2023: R+ transitiva,True,True,True
+UNAC_Callao_Ing_Sistemas_2023: R* orden parcial,True,True,True
+UNAC_Callao_Ing_Sistemas_2023: cadena más larga = camino más largo (networkx),8,8,True
+UNAJ_Juliaca_Ing_Software_Sistemas: cierre = networkx.transitive_closure_dag,195,195,True
+UNAJ_Juliaca_Ing_Software_Sistemas: cierre idéntico (conjunto de pares),True,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas: reducción = networkx.transitive_reduction,True,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas: Warshall triple = Warshall bits = BFS,True,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas: R+ transitiva,True,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas: R* orden parcial,True,True,True
+UNAJ_Juliaca_Ing_Software_Sistemas: cadena más larga = camino más largo (networkx),10,10,True
+UNAP_Puno_Ing_Sistemas_2023: cierre = networkx.transitive_closure_dag,155,155,True
+UNAP_Puno_Ing_Sistemas_2023: cierre idéntico (conjunto de pares),True,True,True
+UNAP_Puno_Ing_Sistemas_2023: reducción = networkx.transitive_reduction,True,True,True
+UNAP_Puno_Ing_Sistemas_2023: Warshall triple = Warshall bits = BFS,True,True,True
+UNAP_Puno_Ing_Sistemas_2023: R+ transitiva,True,True,True
+UNAP_Puno_Ing_Sistemas_2023: R* orden parcial,True,True,True
+UNAP_Puno_Ing_Sistemas_2023: cadena más larga = camino más largo (networkx),10,10,True
+UNI_Lima_Ing_Sistemas_2018: cierre = networkx.transitive_closure_dag,356,356,True
+UNI_Lima_Ing_Sistemas_2018: cierre idéntico (conjunto de pares),True,True,True
+UNI_Lima_Ing_Sistemas_2018: reducción = networkx.transitive_reduction,True,True,True
+UNI_Lima_Ing_Sistemas_2018: Warshall triple = Warshall bits = BFS,True,True,True
+UNI_Lima_Ing_Sistemas_2018: R+ transitiva,True,True,True
+UNI_Lima_Ing_Sistemas_2018: R* orden parcial,True,True,True
+UNI_Lima_Ing_Sistemas_2018: cadena más larga = camino más largo (networkx),10,10,True
+UNSCH_Huamanga_Ing_Sistemas: cierre = networkx.transitive_closure_dag,147,147,True
+UNSCH_Huamanga_Ing_Sistemas: cierre idéntico (conjunto de pares),True,True,True
+UNSCH_Huamanga_Ing_Sistemas: reducción = networkx.transitive_reduction,True,True,True
+UNSCH_Huamanga_Ing_Sistemas: Warshall triple = Warshall bits = BFS,True,True,True
+UNSCH_Huamanga_Ing_Sistemas: R+ transitiva,True,True,True
+UNSCH_Huamanga_Ing_Sistemas: R* orden parcial,True,True,True
+UNSCH_Huamanga_Ing_Sistemas: cadena más larga = camino más largo (networkx),9,9,True
+UNSLG_Ica_Ing_Sistemas_2021: cierre = networkx.transitive_closure_dag,32,32,True
+UNSLG_Ica_Ing_Sistemas_2021: cierre idéntico (conjunto de pares),True,True,True
+UNSLG_Ica_Ing_Sistemas_2021: reducción = networkx.transitive_reduction,True,True,True
+UNSLG_Ica_Ing_Sistemas_2021: Warshall triple = Warshall bits = BFS,True,True,True
+UNSLG_Ica_Ing_Sistemas_2021: R+ transitiva,True,True,True
+UNSLG_Ica_Ing_Sistemas_2021: R* orden parcial,True,True,True
+UNSLG_Ica_Ing_Sistemas_2021: cadena más larga = camino más largo (networkx),4,4,True
+200 grafos: cierre = networkx,200,200,True
+200 grafos: reducción = networkx,200,200,True
+200 grafos: órdenes topológicos = all_topological_sorts,200,200,True
+200 grafos: anticadena máxima = fuerza bruta,200,200,True

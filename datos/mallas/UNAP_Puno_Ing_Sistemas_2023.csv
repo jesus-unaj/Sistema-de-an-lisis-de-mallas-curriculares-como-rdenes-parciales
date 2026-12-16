@@ -1,0 +1,75 @@
+curso,nombre,ciclo,prerrequisitos
+SIS201,Pensamiento Computacional,1,
+SIS202,Introducción a la Ingeniería de Sistemas,1,
+EG101,Comprensión y Argumentación,1,
+EG102,Pensamiento Racional y Ética,1,
+EG103,Matemática Básica,1,
+EG104,Taller de Innovación y Emprendimiento,1,
+EG105,Ecología y Desarrollo Sostenible,1,
+EG119,Seguridad y Defensa Nacional,2,
+EG116,Actividades Físicas y Deportes para la Salud,2,
+HUM203,Inglés Básico,2,
+EG111,Cálculo Diferencial,2,EG103
+EG112,Física I,2,EG103
+SIS204,Programación Orientada a Objetos I,2,SIS201
+SIS205,Estructuras Discretas,2,SIS201
+SIS206,Programación Orientada a Objetos II,3,SIS204
+SIS301,Sistemas Electrónicos y Digitales,3,
+SIS302,Desarrollo Basado en Plataformas I,3,SIS201
+HUM207,Inglés Técnico,3,HUM203
+MAT208,Física II,3,EG112
+MAT209,Cálculo Integral,3,EG111
+EG110,Estadística,3,EG103
+SIS210,Algoritmos y Estructuras de Datos,4,SIS206
+SIS211,Teoría de la Computación,4,SIS204
+SIS303,Base de Datos I,4,SIS204
+MAT212,Cálculo Vectorial,4,MAT209
+MAT213,Álgebra Lineal,4,EG103
+SIS304,Desarrollo Basado en Plataformas II,4,SIS302
+SIS305,Arquitectura de Computadoras,4,SIS301
+SIS214,Análisis y Diseño de Algoritmos,5,SIS210
+SIS306,Base de Datos II,5,SIS303
+SIS307,Ingeniería de Software,5,SIS303
+SIS215,Sistemas Operativos,5,SIS305
+SIS216,Compiladores,5,SIS211
+SIS217,Métodos Numéricos,5,EG103
+SOC218,Ideologías Contemporáneas,5,
+SIS219,Programación Competitiva,6,SIS214
+SIS220,Estructuras de Datos Avanzadas,6,SIS214
+SIS308,Sistemas de Comunicación de Datos,6,SIS215
+SIS309,Sistemas de Información,6,SIS303
+SIS221,Investigación de Operaciones,6,
+SIS222,Ingeniería de Procesos,6,
+SIS223,Teoría y Ciencia de Sistemas,6,SIS202
+SIS310,Interacción Humano Computador,7,SIS309
+SIS224,Lenguajes de Programación,7,SIS211
+SIS225,Computación Paralela y Distribuida,7,SIS214;SIS308
+SIS226,Computación Gráfica,7,SIS220
+SIS311,Inteligencia Artificial,7,SIS220
+SIS227,Programación de Videojuegos,7,SIS214
+SIS312,Administración de Sistemas de Comunicación de Datos,7,SIS308
+SIS228,Formación de Empresas de Base Tecnológica,8,EG104
+SIS229,Formulación y Gestión de Proyectos,8,
+SIS313,Seguridad en Sistemas Informáticos,8,
+SIS314,Internet de las Cosas,8,
+SIS315,Redes Neuronales,8,SIS311
+SIS230,Modelado Sistémico y Simulación,8,SIS223
+SIS231,Investigación en Ingeniería de Sistemas,8,
+SIS232,Proyecto de Tesis en Ingeniería de Sistemas,9,SIS231
+SIS316,Auditoría en Sistemas Computacionales (E),9,SIS313
+SIS317,Tópicos en Ciberseguridad I (E),9,
+SIS318,Tópicos en Sistemas de Información I (E),9,
+SIS319,Aprendizaje Profundo,9,SIS315
+SIS320,Aprendizaje de Máquina,9,SIS315
+SIS321,Procesamiento de Lenguaje Natural,9,SIS315
+SIS322,Ciencia de Datos,9,
+SIS323,Análisis de Datos,9,
+SIS233,Tesis Universitaria,10,SIS232
+SIS234,Práctica Preprofesional,10,
+SIS324,Arquitectura de la Ciberseguridad y Protección de la Infraestructura Crítica (E),10,
+SIS325,Tópicos en Ciberseguridad II (E),10,
+SIS326,Tópicos en Sistemas de Información II (E),10,
+SIS327,Sistemas de Recomendación,10,SIS322
+SIS328,Visualización de Datos,10,SIS322
+SIS329,Visión Artificial,10,SIS320
+SIS330,Robótica,10,SIS320

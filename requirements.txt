@@ -1,0 +1,13 @@
+# Versiones verificadas en el entorno de desarrollo.
+# Antes de entregar, fije las que faltan con:  pip freeze
+numpy==2.5.4
+scipy==1.18.1
+networkx==3.7
+matplotlib==3.11.2
+pandas==3.0.6
+python-docx==1.2.0        # solo para generar los documentos (docs/)
+python-pptx==1.0.2        # solo para generar el póster (docs/)
+# No estaban instaladas en el entorno de desarrollo; fije su versión al instalarlas:
+streamlit
+pytest
+hypothesis

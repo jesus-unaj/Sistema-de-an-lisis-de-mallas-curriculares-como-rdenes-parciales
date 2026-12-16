@@ -1,0 +1,4 @@
+curso,nombre,ciclo,prerrequisitos
+CODIGO1,Nombre del curso 1,1,
+CODIGO2,Nombre del curso 2,2,CODIGO1
+CODIGO3,Nombre del curso 3,3,CODIGO1;CODIGO2
