@@ -68,14 +68,6 @@ Cada resultado se contrasta con una referencia independiente: `networkx`
 (cierre, reducción y conteo de órdenes) y fuerza bruta (anticadena máxima),
 sobre 200 grafos aleatorios y sobre las mallas cargadas.
 
-## Pendiente del equipo
-
-1. Transcribir al menos cinco mallas reales a `datos/mallas/*.csv`, citando la
-   fuente oficial y la fecha de consulta.
-2. Ejecutar `python -m experimentos.run_todo` y usar **esos** números en el
-   informe, el artículo y el póster.
-3. Completar autores, enlace del repositorio y la declaración de uso de IA.
-
 ## Terceros
 
 networkx, NumPy, SciPy, pandas, matplotlib, Streamlit, pytest, hypothesis
